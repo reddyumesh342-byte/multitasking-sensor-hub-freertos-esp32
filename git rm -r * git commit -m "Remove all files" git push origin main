@@ -1,3 +1,0 @@
-git rm -r *
-git commit -m "Remove all files"
-git push origin main

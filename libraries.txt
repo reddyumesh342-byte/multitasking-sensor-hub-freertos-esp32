@@ -1,2 +1,0 @@
-DHT sensor library by Adafruit
-Adafruit Unified Sensor
